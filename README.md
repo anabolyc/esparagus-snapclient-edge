@@ -1,4 +1,23 @@
-# Esparagus Snapclient web-installer for ESP32
+# Esparagus Snapclient (edge) - archived, moved into esparagus-snapclient
+
+> **This repository is archived. Development continues in
+> [sonocotta/esparagus-snapclient](https://github.com/sonocotta/esparagus-snapclient).**
+>
+> This repo existed to publish firmware built from upstream's `develop` branch, separately
+> from the stable builds. That split is gone: the main repo now builds both channels from
+> two submodules of the same upstream repository, and the installer has a **Stable** /
+> **Beta** switch on every board card. Beta is the build this repo used to provide.
+>
+> - **Installer:** <https://sonocotta.github.io/esparagus-snapclient/>
+> - **Repository:** <https://github.com/sonocotta/esparagus-snapclient>
+>
+> The binaries and manifests already published under `docs/artifacts/` are left in place and
+> stay reachable, so anything still pointing at those URLs keeps working. No new firmware is
+> built here - the build workflow has been removed.
+
+---
+
+## Original readme
 
 A synchronous multiroom audio streaming client for [Snapcast](https://github.com/CarlosDerSeher/snapclient) designed specifically for ESP32-based audio devices, with particular focus on the [Sonocotta Esparagus](https://www.tindie.com/stores/sonocotta/) series of audio boards.
 
